@@ -33,7 +33,7 @@ A 10 mm, 50 ohm microstrip drops from the top layer to the bottom layer of a 1.5
 2. I tightened the mesh after two identical ports disagreed by 1.4%. S11 moved by 1.8 dB, so I treat differences under about 2 dB as noise.
 3. The script reproduced my manual result for the starting via before I ran the DOE.
 4. Two designs outside the original nine runs confirmed the prediction.
-5. All 11 runs converged below a Delta S of 0.01.
+5. All runs converged below a Delta S of 0.01.
 
 The full write-up, including limitations, is in [report/report.pdf](report/report.pdf).
 
@@ -50,9 +50,9 @@ python plot_final.py ../data
 
 Plots are saved in `data/`.
 
-## Re-run the simulations
+##  To re-run the simulations
 
-You need Ansys Electronics Desktop. I used the 2025 R2 student version.
+Ansys Electronics Desktop is necessary. I used the 2025 R2 student version.
 
 1. Set `PROJECT` near the top of `scripts/via_doe.py` to the location of `model/day2_via.aedt`.
 2. Close HFSS, then run these from `scripts/`:
