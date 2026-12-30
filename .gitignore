@@ -1,0 +1,9 @@
+__pycache__/
+*.aedtresults/
+*.lock
+*.auto
+*.asol
+*.pyaedt/
+.pyaedt/
+*.log
+.venv/

@@ -1,0 +1,26 @@
+DesignVariation : $er_pp='4.4000000000000004' air_h='2mm' anti_d='1.2mm' drill_d='0.29999999999999999mm' g_off='0.63639610306789274mm' gnd_s='0.90000000000000002mm' h_core='1.0649999999999999mm' h_pp='0.2104mm' pad_d='0.5mm' port_h='2mm' port_w='3mm' sub_w='5mm' t_cu='0.035000000000000003mm' t_gnd='0.0152mm' trace_len='10mm' trace_w='0.37mm' via_x='5mm' z_b='-1.0953999999999999mm'
+Setup : Setup1
+
+==================
+Number of Passes
+Completed : 8
+Maximum   : 15
+Minimum   : 1
+==================
+Criterion : Max Mag. Delta S
+Target    : 0.01
+Current   : 0.0095823
+Target Consecutive Passes  : 1
+Current Consecutive Passes : 1
+Converged : Yes
+==================
+Pass Number|Solved Elements|Max Mag. Delta S|
+          1|           4378|             N/A|
+          2|           5574|         0.15844|
+          3|           7011|         0.03432|
+          4|           8895|        0.021489|
+          5|          11322|        0.018108|
+          6|          14516|         0.02008|
+          7|          18593|        0.012964|
+          8|          23716|       0.0095823|
+
